@@ -29,7 +29,7 @@
 
 - **Applied AI & Multi-Agent Systems:** Designing conversational voice/chat assistants, real-time speech synthesis pipelines, and structured LLM extraction workflows.
 - **Data Engineering & Big Data:** Building ETL pipelines, OCR document processing (`OpenCV` / `Tesseract`), and hybrid storage architectures across **PostgreSQL** and **MongoDB**.
-- **Full-Stack & Cross-Platform Apps:** Shipping responsive web platforms with **Next.js + FastAPI** and native-feel mobile apps with **React Native**.
+- **Full-Stack & Cross-Platform Apps:** Shipping responsive web platforms with **Next.js + FastAPI**, installable PWAs, and native-feel mobile apps with **React Native**.
 
 ---
 
@@ -37,6 +37,7 @@
 
 | Project | Architecture & Problem Solved | Core Stack | Access |
 | :--- | :--- | :--- | :--- |
+| **[Better TUSSAM](https://github.com/alcorher/better-tussam)** | Installable PWA for Seville's public transit featuring live bus telemetry, multi-layer GIS route mapping, and custom proxy gateways bridging REST and spatial endpoints. | `JavaScript` `Python` `Node.js` `Leaflet` `PWA` `Docker` | [Source Code](https://github.com/alcorher/better-tussam) |
 | **AI Voice & Chat Virtual Assistant** | Multi-channel conversational agent automating customer bookings and support over voice and text, combining real-time TTS synthesis with persistent session state. | `Botpress ADK` `Supabase` `Twilio` `ElevenLabs` | 🔒 Private *(Production)* |
 | **[Bluesky Profile Analyzer](https://github.com/alcorher/Identificacion-y-extraccion-de-datos--Datos-no-estructurados)** | Automated social data pipeline that ingests user graphs and posts via AT Protocol, runs structured behavioral analysis with low-latency LLM inference, and stores results in NoSQL. | `Python` `atproto` `Groq API` `MongoDB` | [Source Code](https://github.com/alcorher/Identificacion-y-extraccion-de-datos--Datos-no-estructurados) |
 | **[Automated OCR & Text Extraction](https://github.com/alcorher/Actividad-1.4-OCR)** | Computer vision preprocessing and optical character recognition pipeline that cleans noisy document images and extracts structured text data automatically. | `Python` `OpenCV` `Tesseract OCR` | [Source Code](https://github.com/alcorher/Actividad-1.4-OCR) |
@@ -71,6 +72,9 @@
       <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
       <img src="https://img.shields.io/badge/React_Native-0F172A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Expo-0F172A?style=flat-square&logo=expo&logoColor=FFFFFF" />
+      <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+      <img src="https://img.shields.io/badge/PWA-0F172A?style=flat-square&logo=pwa&logoColor=5A0FC8" />
+      <img src="https://img.shields.io/badge/Leaflet-0F172A?style=flat-square&logo=leaflet&logoColor=199900" />
     </td>
     <td valign="top" align="center">
       <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED" />
@@ -82,9 +86,4 @@
 
 ---
 
-### GitHub Metrics
 
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=alcorher&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alcorher&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" />
-</div>
